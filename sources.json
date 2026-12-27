@@ -228,20 +228,6 @@
       ]
     },
     {
-      "dest": "rewrites/qx/StartUpAds.conf",
-      "url": "https://ddgksf2013.top/rewrite/StartUpAds.conf",
-      "fallback_urls": [
-        "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/StartUpAds.conf"
-      ]
-    },
-    {
-      "dest": "rewrites/qx/BiliBiliAdsLite.conf",
-      "url": "https://ddgksf2013.top/rewrite/BiliBiliAdsLite.conf",
-      "fallback_urls": [
-        "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/BiliBiliAdsLite.conf"
-      ]
-    },
-    {
       "dest": "rewrites/qx/Applet.conf",
       "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/Applet.conf",
       "fallback_urls": [
@@ -277,10 +263,6 @@
       ]
     },
     {
-      "dest": "rewrites/qx/zhihu.ads.js",
-      "url": "https://ddgksf2013.top/scripts/zhihu.ads.js"
-    },
-    {
       "dest": "rewrites/qx/YoutubeAds.conf",
       "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/YoutubeAds.conf",
       "fallback_urls": [
@@ -314,14 +296,6 @@
       "fallback_urls": [
         "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/NeteaseAds.conf"
       ]
-    },
-    {
-      "dest": "rewrites/qx/XiaoHongShuAds.conf",
-      "url": "https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf"
-    },
-    {
-      "dest": "rewrites/qx/bdpan.ads.js",
-      "url": "https://ddgksf2013.top/scripts/bdpan.ads.js"
     },
     {
       "dest": "rewrites/qx/TwitchAdBlock.sgmodule",
@@ -386,10 +360,6 @@
       "fallback_urls": [
         "https://cdn.jsdelivr.net/gh/KOP-XIAO/QuantumultX@master/Scripts/streaming-ui-check.js"
       ]
-    },
-    {
-      "dest": "scripts/qx/server-info-pure.js",
-      "url": "https://ddgksf2013.top/scripts/server-info-pure.js"
     }
   ]
 }

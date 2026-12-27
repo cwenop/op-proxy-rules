@@ -34,6 +34,13 @@
 - 广告规则（Mihomo MRS）：`https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/adrules-mihomo.mrs`
 - 个人代理规则（QX）：`https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/custom/qx/my-proxy.list`
 
+
+## 未镜像项说明
+
+- 以下两类内容**不在本仓库镜像范围**，在 Quantumult X 中保持原有直连上游即可：
+  1. 付费会员 / VIP 绕过类第三方脚本；
+  2. 墨鱼自建站（`ddgksf2013.top/rewrite/*` 与 `ddgksf2013.top/scripts/*`）中限制自动化抓取的 6 个私有/受限脚本（`StartUpAds.conf`、`BiliBiliAdsLite.conf`、`XiaoHongShuAds.conf`、`zhihu.ads.js`、`bdpan.ads.js`、`server-info-pure.js`）。
+
 ## 上游致谢
 
 本仓库镜像同步的公共规则与脚本版权及维护归原作者所有，仅作个人备份与稳定访问使用，并完整保留原文件头部声明：
