@@ -1,0 +1,395 @@
+{
+  "unbreak_strip_domains": [
+    "clientservices.googleapis.com",
+    "update.googleapis.com",
+    "dl.google.com",
+    "dl.l.google.com"
+  ],
+  "sources": [
+    {
+      "dest": "rules/clash/unbreak.list",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Filter/master/Unbreak.list",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Filter@master/Unbreak.list"
+      ],
+      "strip_unbreak_chrome": true
+    },
+    {
+      "dest": "rules/clash/wechat.yaml",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.yaml",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/WeChat/WeChat.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/ai.yaml",
+      "url": "https://ddgksf2013.top/filter/Ai.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/ddgksf2013/Filter/master/Ai.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/adrules-mihomo.mrs",
+      "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/Cats-Team/AdRules@main/adrules-mihomo.mrs"
+      ],
+      "binary": true
+    },
+    {
+      "dest": "rules/clash/BiliBili.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BiliBili/BiliBili.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Bahamut.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Bahamut/Bahamut.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bahamut/Bahamut.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/GlobalMedia.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GlobalMedia/GlobalMedia_Classical.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GlobalMedia/GlobalMedia_Classical.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Apple.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Apple/Apple_Classical.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Github.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GitHub/GitHub.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Microsoft.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Microsoft/Microsoft.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Google.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Telegram.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Telegram/Telegram.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Twitter.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Twitter/Twitter.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Game.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Game/Game.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/Game.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/ProxyLite.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ProxyLite/ProxyLite.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ProxyLite/ProxyLite.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Direct.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Direct/Direct.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.yaml"
+      ],
+      "strip_unbreak_chrome": true
+    },
+    {
+      "dest": "rules/clash/Lan.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Lan/Lan.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Download.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Download/Download.yaml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Download/Download.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/ChinaIP.yaml",
+      "url": "https://cdn.jsdelivr.net/gh/soffchen/GeoIP2-CN@release/clash-rule-provider.yml",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/soffchen/GeoIP2-CN/release/clash-rule-provider.yml"
+      ]
+    },
+    {
+      "dest": "rules/clash/SteamCN.yaml",
+      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/SteamCN.yaml",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Providers/Ruleset/SteamCN.yaml"
+      ]
+    },
+    {
+      "dest": "rules/clash/Steam.yaml",
+      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Steam.yaml",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Providers/Ruleset/Steam.yaml"
+      ]
+    },
+    {
+      "dest": "rules/qx/Spotify.list",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Spotify/Spotify.list",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/QuantumultX/Spotify/Spotify.list"
+      ]
+    },
+    {
+      "dest": "rules/qx/Unbreak.list",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Filter/master/Unbreak.list",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Filter@master/Unbreak.list"
+      ],
+      "strip_unbreak_chrome": true
+    },
+    {
+      "dest": "rules/qx/AdRules.conf",
+      "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/Cats-Team/AdRules@main/qx.conf"
+      ]
+    },
+    {
+      "dest": "rules/qx/WeChat.list",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/WeChat/WeChat.list",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/QuantumultX/WeChat/WeChat.list"
+      ]
+    },
+    {
+      "dest": "rules/qx/GoogleVoice.list",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Filter/master/GoogleVoice.list",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Filter@master/GoogleVoice.list"
+      ]
+    },
+    {
+      "dest": "rules/qx/Streaming.list",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Filter/master/Streaming.list",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Filter@master/Streaming.list"
+      ]
+    },
+    {
+      "dest": "rules/qx/StreamingSE.list",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Filter/master/StreamingSE.list",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Filter@master/StreamingSE.list"
+      ]
+    },
+    {
+      "dest": "rules/qx/Apple.list",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Apple/Apple.list",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/QuantumultX/Apple/Apple.list"
+      ]
+    },
+    {
+      "dest": "rules/qx/Proxy.list",
+      "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ConnersHua/RuleGo@master/Surge/Ruleset/Proxy.list"
+      ]
+    },
+    {
+      "dest": "rules/qx/ASN.China.list",
+      "url": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/VirgilClyne/GetSomeFries@main/ruleset/ASN.China.list"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/StartUpAds.conf",
+      "url": "https://ddgksf2013.top/rewrite/StartUpAds.conf",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/StartUpAds.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/BiliBiliAdsLite.conf",
+      "url": "https://ddgksf2013.top/rewrite/BiliBiliAdsLite.conf",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/BiliBiliAdsLite.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/Applet.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/Applet.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/Applet.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/GoofishAds.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/GoofishAds.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/GoofishAds.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/TieBaAds.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/TieBaAds.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/TieBaAds.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/SmzdmAds.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/SmzdmAds.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/SmzdmAds.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/CaiYunAds.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/CaiYunAds.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/CaiYunAds.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/zhihu.ads.js",
+      "url": "https://ddgksf2013.top/scripts/zhihu.ads.js"
+    },
+    {
+      "dest": "rewrites/qx/YoutubeAds.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/YoutubeAds.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/YoutubeAds.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/WeiboAds.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/WeiboAds.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/WeiboAds.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/Ximalaya.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/Ximalaya.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/Ximalaya.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/AmapAds.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/AmapAds.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/AmapAds.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/NeteaseAds.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/NeteaseAds.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/NeteaseAds.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/XiaoHongShuAds.conf",
+      "url": "https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf"
+    },
+    {
+      "dest": "rewrites/qx/bdpan.ads.js",
+      "url": "https://ddgksf2013.top/scripts/bdpan.ads.js"
+    },
+    {
+      "dest": "rewrites/qx/TwitchAdBlock.sgmodule",
+      "url": "https://raw.githubusercontent.com/Yswag/for-own-use/main/module/TwitchAdBlock.sgmodule",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/Yswag/for-own-use@main/module/TwitchAdBlock.sgmodule"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/Q-Search.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Html/Q-Search.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/Html/Q-Search.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/Douban.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Html/Douban.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/Html/Douban.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/General.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Html/General.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/Html/General.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/EndlessGoogle.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Html/EndlessGoogle.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/Html/EndlessGoogle.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/UnblockURLinWeChat.conf",
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/Function/UnblockURLinWeChat.conf",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/ddgksf2013/Rewrite@master/Function/UnblockURLinWeChat.conf"
+      ]
+    },
+    {
+      "dest": "rewrites/qx/iRingo.WeatherKit.snippet",
+      "url": "https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.snippet"
+    },
+    {
+      "dest": "rewrites/qx/DualSubs.YouTube.snippet",
+      "url": "https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.snippet"
+    },
+    {
+      "dest": "scripts/qx/resource-parser.js",
+      "url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/KOP-XIAO/QuantumultX@master/Scripts/resource-parser.js"
+      ]
+    },
+    {
+      "dest": "scripts/qx/streaming-ui-check.js",
+      "url": "https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/streaming-ui-check.js",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/KOP-XIAO/QuantumultX@master/Scripts/streaming-ui-check.js"
+      ]
+    },
+    {
+      "dest": "scripts/qx/server-info-pure.js",
+      "url": "https://ddgksf2013.top/scripts/server-info-pure.js"
+    }
+  ]
+}

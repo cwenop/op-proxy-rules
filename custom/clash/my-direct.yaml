@@ -1,0 +1,8 @@
+# Personal direct / ad-unbreak rules (Clash / Mihomo classical format)
+payload:
+  # Anti-false-positive overrides (place before Ad REJECT rule)
+  - DOMAIN,ad.12306.cn
+  - DOMAIN,sdkapp.uve.weibo.com
+
+  # ZeroTier UDP port
+  - DST-PORT,9993

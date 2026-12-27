@@ -1,0 +1,3 @@
+# Personal direct / ad-unbreak rules (Quantumult X format)
+host, ad.12306.cn, direct
+host, sdkapp.uve.weibo.com, direct

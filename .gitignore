@@ -1,0 +1,14 @@
+# Ignore OS and editor junk
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.log
+
+# Safety guard: NEVER commit proxy configs, keys, or certificates to this public rules repo
+*.p12
+*.pem
+*.key
+*secret*
+*opwin*.yaml
+*quantumult*.conf

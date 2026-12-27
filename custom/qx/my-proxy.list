@@ -1,0 +1,7 @@
+# Personal proxy rules (Quantumult X format)
+# Covers Chrome Ask Gemini region/update domains
+host, clientservices.googleapis.com, 全球加速
+host, update.googleapis.com, 全球加速
+host, dl.google.com, 全球加速
+host, dl.l.google.com, 全球加速
+host, lens.l.google.com, 全球加速

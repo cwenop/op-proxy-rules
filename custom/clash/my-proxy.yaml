@@ -1,0 +1,16 @@
+# Personal proxy rules (Clash / Mihomo classical format)
+# Covers Chrome Ask Gemini region/update domains + missing domains from QX rulesets
+payload:
+  # Chrome Variations & component updates (prevent Unbreak/Direct from routing CN direct)
+  - DOMAIN,clientservices.googleapis.com
+  - DOMAIN,update.googleapis.com
+  - DOMAIN,dl.google.com
+  - DOMAIN,dl.l.google.com
+
+  # Google Voice missing domain (not covered by blackmatrix7 Google.yaml)
+  - DOMAIN,lens.l.google.com
+
+  # Spotify minor endpoints not covered by GlobalMedia.yaml
+  - DOMAIN-SUFFIX,spotilocal.com
+  - IP-CIDR,104.154.127.126/32,no-resolve
+  - IP-CIDR,35.186.224.47/32,no-resolve
