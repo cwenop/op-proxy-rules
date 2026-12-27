@@ -1,0 +1,333 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+find-process-mode: strict
+
+profile:
+  store-selected: true
+  store-fake-ip: true
+
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: blacklist
+  fake-ip-filter:
+    - "*"
+    - +.lan
+    - +.local
+    - time.*.com
+    - ntp.*.com
+    - +.market.xiaomi.com
+    - +.msftconnecttest.com
+    - +.msftncsi.com
+  use-hosts: false
+  use-system-hosts: false
+  respect-rules: true
+  default-nameserver:
+    - 223.5.5.5
+    - 182.254.116.116
+  nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver-policy:
+    'geosite:cn':
+      - 223.5.5.5
+      - 119.29.29.29
+  proxy-server-nameserver:
+    - https://doh.pub/dns-query
+    - https://dns.alidns.com/dns-query
+  direct-nameserver:
+    - 223.6.6.6
+    - 119.29.29.29
+  fallback:
+    - https://1.1.1.1/dns-query
+    - https://dns.google/dns-query
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+      - 240.0.0.0/4
+      - 0.0.0.0/32
+    domain:
+      - +.google.com
+      - +.facebook.com
+      - +.youtube.com
+
+sniffer:
+  enable: true
+  parse-pure-ip: true
+  force-dns-mapping: true
+  override-destination: false
+  sniff:
+    HTTP:
+      ports:
+        - 80
+        - 443
+      override-destination: false
+    TLS:
+      ports:
+        - 443
+  skip-domain:
+    - +.push.apple.com
+  skip-dst-address:
+    - 91.105.192.0/23
+    - 91.108.4.0/22
+    - 91.108.8.0/21
+    - 91.108.16.0/21
+    - 91.108.56.0/22
+    - 95.161.64.0/20
+    - 149.154.160.0/20
+    - 185.76.151.0/24
+    - 2001:67c:4e8::/48
+    - 2001:b28:f23c::/47
+    - 2001:b28:f23f::/48
+    - 2a0a:f280:203::/48
+
+proxies: []
+
+proxy-groups:
+  - name: 🗺️ 全球加速
+    type: select
+    proxies:
+      - DIRECT
+
+  - name: 🍻 内网直连
+    type: select
+    proxies:
+      - DIRECT
+
+  - name: 🎮 游戏加速
+    type: select
+    proxies:
+      - 🗺️ 全球加速
+      - 🍻 内网直连
+
+  - name: 🌏 国际媒体
+    type: select
+    proxies:
+      - 🗺️ 全球加速
+      - 🍻 内网直连
+
+  - name: 🍎 苹果服务
+    type: select
+    proxies:
+      - 🗺️ 全球加速
+      - 🍻 内网直连
+
+  - name: 🧸 哔哩哔哩
+    type: select
+    proxies:
+      - 🗺️ 全球加速
+      - 🍻 内网直连
+
+  - name: 🪜 兜底分流
+    type: select
+    proxies:
+      - 🗺️ 全球加速
+      - 🍻 内网直连
+
+rules:
+  - DST-PORT,9993,DIRECT
+  - IP-CIDR,192.168.0.0/16,🍻 内网直连,no-resolve
+  - RULE-SET,Lan,DIRECT
+  - RULE-SET,my-proxy,🗺️ 全球加速
+  - RULE-SET,my-direct,DIRECT
+  - RULE-SET,unbreak,DIRECT
+  - RULE-SET,Ad,REJECT
+  - RULE-SET,SteamCN,DIRECT
+  - RULE-SET,Steam,🎮 游戏加速
+  - PROCESS-NAME,ArenaBreakout.exe,🎮 游戏加速
+  - PROCESS-NAME,PathOfExile.exe,🎮 游戏加速
+  - RULE-SET,Game,🎮 游戏加速
+  - RULE-SET,ai_all,🗺️ 全球加速
+  - RULE-SET,wechat_direct,DIRECT
+  - RULE-SET,Telegram,🗺️ 全球加速
+  - RULE-SET,Twitter,🗺️ 全球加速
+  - RULE-SET,BiliBili,🧸 哔哩哔哩
+  - RULE-SET,Bahamut,🌏 国际媒体
+  - RULE-SET,GlobalMedia,🌏 国际媒体
+  - RULE-SET,Github,🗺️ 全球加速
+  - RULE-SET,Google,🗺️ 全球加速
+  - RULE-SET,Microsoft,🗺️ 全球加速
+  - RULE-SET,Apple,🍎 苹果服务
+  - DOMAIN-SUFFIX,amazonaws.com,🗺️ 全球加速
+  - RULE-SET,Download,DIRECT
+  - RULE-SET,ProxyLite,🗺️ 全球加速
+  - RULE-SET,Direct,DIRECT
+  - GEOSITE,cn,DIRECT
+  - RULE-SET,ChinaIP,DIRECT
+  - GEOIP,CN,DIRECT
+  - MATCH,🪜 兜底分流
+
+rule-providers:
+  my-proxy:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/custom/clash/my-proxy.yaml
+    path: ./ruleset/my-proxy.yaml
+    interval: 86400
+
+  my-direct:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/custom/clash/my-direct.yaml
+    path: ./ruleset/my-direct.yaml
+    interval: 86400
+
+  unbreak:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/unbreak.list
+    path: ./ruleset/unbreak.yaml
+    interval: 86400
+
+  wechat_direct:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/wechat.yaml
+    path: ./ruleset/wechat.yaml
+    interval: 86400
+
+  ai_all:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/ai.yaml
+    path: ./ruleset/ai.yaml
+    interval: 86400
+
+  Ad:
+    type: http
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/adrules-mihomo.mrs
+    path: ./ruleset/adrules.mrs
+    interval: 86400
+
+  BiliBili:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/BiliBili.yaml
+    path: ./ruleset/BiliBili.yaml
+    interval: 86400
+
+  Bahamut:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Bahamut.yaml
+    path: ./ruleset/Bahamut.yaml
+    interval: 86400
+
+  GlobalMedia:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/GlobalMedia.yaml
+    path: ./ruleset/GlobalMedia.yaml
+    interval: 86400
+
+  Apple:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Apple.yaml
+    path: ./ruleset/Apple.yaml
+    interval: 86400
+
+  Github:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Github.yaml
+    path: ./ruleset/Github.yaml
+    interval: 86400
+
+  Microsoft:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Microsoft.yaml
+    path: ./ruleset/Microsoft.yaml
+    interval: 86400
+
+  Google:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Google.yaml
+    path: ./ruleset/Google.yaml
+    interval: 86400
+
+  Telegram:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Telegram.yaml
+    path: ./ruleset/Telegram.yaml
+    interval: 86400
+
+  Twitter:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Twitter.yaml
+    path: ./ruleset/Twitter.yaml
+    interval: 86400
+
+  Game:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Game.yaml
+    path: ./ruleset/Game.yaml
+    interval: 86400
+
+  ProxyLite:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/ProxyLite.yaml
+    path: ./ruleset/ProxyLite.yaml
+    interval: 86400
+
+  Direct:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Direct.yaml
+    path: ./ruleset/Direct.yaml
+    interval: 86400
+
+  Lan:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Lan.yaml
+    path: ./ruleset/Lan.yaml
+    interval: 86400
+
+  Download:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Download.yaml
+    path: ./ruleset/Download.yaml
+    interval: 86400
+
+  ChinaIP:
+    type: http
+    behavior: ipcidr
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/ChinaIP.yaml
+    path: ./ruleset/ChinaIP.yaml
+    interval: 86400
+
+  SteamCN:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/SteamCN.yaml
+    path: ./providers/SteamCN.yaml
+    interval: 86400
+
+  Steam:
+    type: http
+    behavior: classical
+    url: https://raw.githubusercontent.com/cwenop/op-proxy-rules/main/rules/clash/Steam.yaml
+    path: ./providers/Steam.yaml
+    interval: 86400
