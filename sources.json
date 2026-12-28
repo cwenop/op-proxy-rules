@@ -467,13 +467,6 @@
                         "url":  "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/XiaoYuZhouAds.conf"
                     },
                     {
-                        "dest":  "rewrites/qx/RedditAds.conf",
-                        "fallback_urls":  [
-                                              "https://gcore.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/RedditAds.conf"
-                                          ],
-                        "url":  "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/RedditAds.conf"
-                    },
-                    {
                         "dest":  "rewrites/qx/WeRead.sgmodule",
                         "fallback_urls":  [
                                               "https://gcore.jsdelivr.net/gh/Maasea/sgmodule@master/WeRead.sgmodule"
