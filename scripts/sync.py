@@ -11,10 +11,22 @@ from __future__ import annotations
 
 import json
 import pathlib
+import re
 import sys
 import time
 import urllib.error
 import urllib.request
+
+RE_GH_RAW_REFS = re.compile(
+    r"https://raw\.githubusercontent\.com/([^/\s\"'#]+)/([^/\s\"'#]+)/refs/heads/([^/\s\"'#]+)/([^\s,\"')]+)"
+)
+RE_GH_RAW = re.compile(
+    r"https://raw\.githubusercontent\.com/([^/\s\"'#]+)/([^/\s\"'#]+)/([^/\s\"'#]+)/([^\s,\"')]+)"
+)
+RE_GH_BLOB_RAW = re.compile(
+    r"https://github\.com/([^/\s\"'#]+)/([^/\s\"'#]+)/raw/(?:refs/heads/)?([^/\s\"'#]+)/([^\s,\"')]+)"
+)
+RE_CDN_JSDELIVR = re.compile(r"https://cdn\.jsdelivr\.net/gh/")
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MANIFEST_PATH = ROOT / "sources.json"
@@ -75,6 +87,26 @@ def strip_chrome_domains(text: str, domains: list[str]) -> tuple[str, int]:
     return "\n".join(out_lines) + trailing, removed
 
 
+def rewrite_subresource_urls(text: str) -> tuple[str, int]:
+    """Rewrite embedded GitHub raw / cdn.jsdelivr sub-script URLs to gcore.jsdelivr.net."""
+    changed = 0
+    out_lines: list[str] = []
+    for line in text.splitlines():
+        stripped = line.strip()
+        if stripped and not stripped.startswith(("#", ";", "//")):
+            nl = RE_GH_RAW_REFS.sub(r"https://gcore.jsdelivr.net/gh/\1/\2@\3/\4", line)
+            nl = RE_GH_RAW.sub(r"https://gcore.jsdelivr.net/gh/\1/\2@\3/\4", nl)
+            nl = RE_GH_BLOB_RAW.sub(r"https://gcore.jsdelivr.net/gh/\1/\2@\3/\4", nl)
+            nl = RE_CDN_JSDELIVR.sub("https://gcore.jsdelivr.net/gh/", nl)
+            if nl != line:
+                changed += 1
+            out_lines.append(nl)
+        else:
+            out_lines.append(line)
+    trailing = "\n" if text.endswith("\n") else ""
+    return "\n".join(out_lines) + trailing, changed
+
+
 def main() -> int:
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     strip_domains: list[str] = manifest.get("unbreak_strip_domains", [])
@@ -114,8 +146,16 @@ def main() -> int:
             stripped_n = 0
             if item.get("strip_unbreak_chrome"):
                 text, stripped_n = strip_chrome_domains(text, strip_domains)
+            rewritten_n = 0
+            if item["dest"].startswith("rewrites/qx/"):
+                text, rewritten_n = rewrite_subresource_urls(text)
             dest.write_text(text, encoding="utf-8", newline="\n")
-            extra = f", stripped {stripped_n} Chrome rule(s)" if stripped_n else ""
+            extras = []
+            if stripped_n:
+                extras.append(f"stripped {stripped_n} Chrome rule(s)")
+            if rewritten_n:
+                extras.append(f"rewrote {rewritten_n} sub-resource URL(s) -> gcore.jsdelivr.net")
+            extra = (", " + ", ".join(extras)) if extras else ""
             print(f"[OK]   {item['dest']} ({len(text.splitlines())} lines{extra}) <- {used_url}")
         ok_count += 1
 
