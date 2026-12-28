@@ -451,6 +451,55 @@
                     {
                         "dest":  "rewrites/qx/DualSubs.Spotify.snippet",
                         "url":  "https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.snippet"
+                    },
+                    {
+                        "dest":  "rewrites/qx/TxvideoAD.snippet",
+                        "fallback_urls":  [
+                                              "https://gcore.jsdelivr.net/gh/ZenmoFeiShi/Qx@main/TxvideoAD.snippet"
+                                          ],
+                        "url":  "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TxvideoAD.snippet"
+                    },
+                    {
+                        "dest":  "rewrites/qx/XiaoYuZhouAds.conf",
+                        "fallback_urls":  [
+                                              "https://gcore.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/XiaoYuZhouAds.conf"
+                                          ],
+                        "url":  "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/XiaoYuZhouAds.conf"
+                    },
+                    {
+                        "dest":  "rewrites/qx/RedditAds.conf",
+                        "fallback_urls":  [
+                                              "https://gcore.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/RedditAds.conf"
+                                          ],
+                        "url":  "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/RedditAds.conf"
+                    },
+                    {
+                        "dest":  "rewrites/qx/WeRead.sgmodule",
+                        "fallback_urls":  [
+                                              "https://gcore.jsdelivr.net/gh/Maasea/sgmodule@master/WeRead.sgmodule"
+                                          ],
+                        "url":  "https://raw.githubusercontent.com/Maasea/sgmodule/master/WeRead.sgmodule"
+                    },
+                    {
+                        "dest":  "rewrites/qx/CainiaoAds.conf",
+                        "fallback_urls":  [
+                                              "https://gcore.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/CainiaoAds.conf"
+                                          ],
+                        "url":  "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/CainiaoAds.conf"
+                    },
+                    {
+                        "dest":  "rewrites/qx/TaoPiaoPiaoAds.conf",
+                        "fallback_urls":  [
+                                              "https://gcore.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/TaoPiaoPiaoAds.conf"
+                                          ],
+                        "url":  "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/TaoPiaoPiaoAds.conf"
+                    },
+                    {
+                        "dest":  "rewrites/qx/FakeiOSAds.conf",
+                        "fallback_urls":  [
+                                              "https://gcore.jsdelivr.net/gh/ddgksf2013/Rewrite@master/AdBlock/FakeiOSAds.conf"
+                                          ],
+                        "url":  "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/FakeiOSAds.conf"
                     }
                 ]
 }
