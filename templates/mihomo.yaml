@@ -170,7 +170,7 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/custom/clash/my-proxy.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/custom/clash/my-proxy.yaml
     path: ./ruleset/my-proxy.yaml
     interval: 86400
 
@@ -178,7 +178,7 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/custom/clash/my-direct.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/custom/clash/my-direct.yaml
     path: ./ruleset/my-direct.yaml
     interval: 86400
 
@@ -186,7 +186,7 @@ rule-providers:
     type: http
     behavior: classical
     format: text
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/unbreak.list
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/unbreak.list
     path: ./ruleset/unbreak.yaml
     interval: 86400
 
@@ -194,14 +194,14 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/wechat.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/wechat.yaml
     path: ./ruleset/wechat.yaml
     interval: 86400
 
   ai_all:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/ai.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/ai.yaml
     path: ./ruleset/ai.yaml
     interval: 86400
 
@@ -209,125 +209,125 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/adrules-mihomo.mrs
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/adrules-mihomo.mrs
     path: ./ruleset/adrules.mrs
     interval: 86400
 
   BiliBili:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/BiliBili.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/BiliBili.yaml
     path: ./ruleset/BiliBili.yaml
     interval: 86400
 
   Bahamut:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Bahamut.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Bahamut.yaml
     path: ./ruleset/Bahamut.yaml
     interval: 86400
 
   GlobalMedia:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/GlobalMedia.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/GlobalMedia.yaml
     path: ./ruleset/GlobalMedia.yaml
     interval: 86400
 
   Apple:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Apple.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Apple.yaml
     path: ./ruleset/Apple.yaml
     interval: 86400
 
   Github:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Github.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Github.yaml
     path: ./ruleset/Github.yaml
     interval: 86400
 
   Microsoft:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Microsoft.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Microsoft.yaml
     path: ./ruleset/Microsoft.yaml
     interval: 86400
 
   Google:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Google.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Google.yaml
     path: ./ruleset/Google.yaml
     interval: 86400
 
   Telegram:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Telegram.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Telegram.yaml
     path: ./ruleset/Telegram.yaml
     interval: 86400
 
   Twitter:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Twitter.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Twitter.yaml
     path: ./ruleset/Twitter.yaml
     interval: 86400
 
   Game:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Game.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Game.yaml
     path: ./ruleset/Game.yaml
     interval: 86400
 
   ProxyLite:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/ProxyLite.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/ProxyLite.yaml
     path: ./ruleset/ProxyLite.yaml
     interval: 86400
 
   Direct:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Direct.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Direct.yaml
     path: ./ruleset/Direct.yaml
     interval: 86400
 
   Lan:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Lan.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Lan.yaml
     path: ./ruleset/Lan.yaml
     interval: 86400
 
   Download:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Download.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Download.yaml
     path: ./ruleset/Download.yaml
     interval: 86400
 
   ChinaIP:
     type: http
     behavior: ipcidr
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/ChinaIP.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/ChinaIP.yaml
     path: ./ruleset/ChinaIP.yaml
     interval: 86400
 
   SteamCN:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/SteamCN.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/SteamCN.yaml
     path: ./providers/SteamCN.yaml
     interval: 86400
 
   Steam:
     type: http
     behavior: classical
-    url: https://cdn.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Steam.yaml
+    url: https://gcore.jsdelivr.net/gh/cwenop/op-proxy-rules@main/rules/clash/Steam.yaml
     path: ./providers/Steam.yaml
     interval: 86400
